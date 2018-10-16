@@ -107,8 +107,9 @@ Make sure login will happen if correct username and password is used
  
 ### Output:
  * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
  * Feedback: "Welcome" is shown
- * A button for logout is shown.
+ * A button for logout and create reminder is shown.
  * (No login form)
 
 ***
@@ -122,8 +123,9 @@ Make sure we are kept logged in after a reload of the page
  
 ### Output:
  * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
  * No feedback is shown
- * A button for logout is shown.
+ * A button for logout and create reminder is shown.
 
 ***
 
@@ -136,8 +138,9 @@ Make sure we are kept logged in after a reload of the page
  
 ### Output:
  * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
  * No feedback is shown
- * A button for logout is shown.
+ * A button for logout and create reminder is shown.
 
 ***
 
@@ -150,8 +153,9 @@ Make sure we are logged in all windows and tabs of the same browser
  
 ### Output:
  * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
  * No feedback is shown
- * A button for logout is shown.
+ * A button for logout and create reminder is shown.
 
 ***
 
@@ -227,8 +231,9 @@ Normal navigation to page, page is shown.
  
 ### Output:
  * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
  * The feedback "Welcome and you will be remembered" is shown
- * A logout button is shown
+ * A logout button and create reminder button is shown
  * Client has cookies for username and password, username is "Admin", password is a random string, unreadable
  
 ***
@@ -241,8 +246,9 @@ Normal navigation to page, page is shown.
  
 ### Output:
  * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
  * No feedback is shown
- * A logout button is shown
+ * A logout button and create reminder button is shown
  * Client has cookies for username and password, username is "Admin", password is a random string, unreadable
  
 ***
@@ -256,8 +262,9 @@ Normal navigation to page, page is shown.
  
 ### Output:
  * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
  * Feedback "Welcome back with cookie" is shown
- * A logout button is shown
+ * A logout button and create reminder button is shown
  * Client still has cookies for username and password, username is "Admin", password is a random string, unreadable
  
 ***
@@ -498,3 +505,65 @@ When user wants to register a registration form should be shown.
 
 ### Output
  * See TC1.7
+
+***
+
+## Test case 5.1, View reminders
+
+### Input:
+ * Testcase 1.7
+ * Navigate to site.
+ 
+### Output:
+ * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a list of reminders if not empty.
+ * Feedback: "Welcome" is shown
+ * A button for logout and create reminder is shown.
+ * (No login form)
+
+***
+
+## Test case 6.1, Create reminder
+
+### Input:
+ * Testcase 1.7
+ * Navigate to site.
+ * Click "Create reminder"
+ 
+### Output:
+ * The text "Logged in", is shown.
+ * The text "Reminders"
+ * A form for creating a reminder is shown
+ * A button for logout is shown.
+ * (No login form)
+
+***
+
+## Test case 6.2, Create reminder
+
+### Input:
+ * Testcase 6.1
+ * Navigate to site.
+ * Fill reminder field with "Reminder".
+ * Click "create"
+ 
+### Output:
+ * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and a reminder called "Reminder".
+ * A button for logout and create reminder is shown.
+ * (No login form)
+
+***
+
+## Test case 7.1, Delete reminder
+
+### Input:
+ * Testcase 6.2
+ * Navigate to site.
+ * Click the reminder called "Reminder"
+ 
+### Output:
+ * The text "Logged in", is shown.
+ * The text "Reminders", is shown with instructions and list of reminders if not empty.
+ * A button for logout and create reminder is shown.
+ * (No login form)
