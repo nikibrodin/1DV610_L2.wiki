@@ -1,12 +1,15 @@
 [Test case 1](#1)
-[Test case 2](#1)  
-[Test case 3](#1)  
-[Test case 4](#1)  
-[Test case 5](#1)  
-[Test case 6](#1)  
-[Test case 7](#1)  
+[Test case 2](#2)  
+[Test case 3](#3)  
+[Test case 4](#4)  
+[Test case 5](#5)  
+[Test case 6](#6)  
+[Test case 7](#7)  
 
 <a name="1"/>
+
+***
+
 ## Test case 1.1, Navigate to Page 
 Normal navigation to page, page is shown.
 
