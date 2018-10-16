@@ -172,6 +172,7 @@ Make sure we are logged in all windows and tabs of the same browser
 ***
 
 <a name="2"/>
+
 ## Test case 2.1: Logout
 Make sure we are logged out after pressing logout
 
@@ -231,6 +232,7 @@ Make sure we are logged out after closing the browser
 ***
 
 <a name="3"/>
+
 ## Test case 3.1, Login with "Keep me logged in" 
 Normal navigation to page, page is shown.
 
@@ -361,6 +363,7 @@ Make sure a cookie password are not the same every time...
 ***
  
 <a name="4"/>
+
 ## Test case 4.1, Show Register Form
 When user wants to register a registration form should be shown.
 
@@ -524,6 +527,7 @@ When user wants to register a registration form should be shown.
 ***
 
 <a name="5"/>
+
 ## Test case 5.1, View reminders
 
 ### Input:
@@ -540,6 +544,7 @@ When user wants to register a registration form should be shown.
 ***
 
 <a name="6"/>
+
 ## Test case 6.1, Create reminder
 
 ### Input:
@@ -573,6 +578,7 @@ When user wants to register a registration form should be shown.
 ***
 
 <a name="7"/>
+
 ## Test case 7.1, Delete reminder
 
 ### Input:
