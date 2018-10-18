@@ -1,10 +1,10 @@
-* [Test case 1](#1)
-* [Test case 2](#2)  
-* [Test case 3](#3)  
-* [Test case 4](#4)  
-* [Test case 5](#5)  
-* [Test case 6](#6)  
-* [Test case 7](#7)  
+* [Test case 1, Login](#1)
+* [Test case 2, Logout](#2)  
+* [Test case 3, Cookies](#3)  
+* [Test case 4, Register](#4)  
+* [Test case 5, Reminders](#5)  
+* [Test case 6, Create reminder](#6)  
+* [Test case 7, Delete reminder](#7)  
 
 <a name="1"/>
 
