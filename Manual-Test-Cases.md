@@ -554,8 +554,8 @@ When user wants to register a registration form should be shown.
  
 ### Output:
  * The text "Logged in", is shown.
- * The text "Reminders"
- * A form for creating a reminder is shown
+ * The text "Reminders", is shown.
+ * A form for creating a reminder is shown.
  * A button for logout is shown.
  * (No login form)
 
